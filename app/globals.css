@@ -1,0 +1,44 @@
+/* stylelint-disable at-rule-no-unknown */
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* FORCE GRADIENT - This WILL work */
+html {
+  background: linear-gradient(135deg, #e0e7ff 0%, #dbeafe 50%, #eff6ff 100%) !important;
+  min-height: 100% !important;
+}
+
+body {
+  background: transparent !important;
+  color: #0f172a;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Force all main containers to be transparent */
+main, div, section {
+  background: transparent !important;
+}
+
+/* Keep white backgrounds for specific elements */
+nav, .bg-white, [class*="bg-white"] {
+  background-color: #ffffff !important;
+}
+
+/* Ensure form card stays white */
+.max-w-2xl {
+  background-color: #ffffff !important;
+}
